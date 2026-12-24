@@ -1,4 +1,4 @@
-# Letter Quest overlay
+# Letter-Quest-Remastered-Solver
 
 Start the game (windowed), then double-click `run.bat`. The best word is numbered on the tiles in
 the order to click them, and the top five are listed with predicted damage. Close the
